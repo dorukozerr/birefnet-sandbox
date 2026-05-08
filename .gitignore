@@ -1,0 +1,16 @@
+.vim
+
+outputs
+
+*.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# uv
+.venv/
+
+# pytest
+.pytest_cache/

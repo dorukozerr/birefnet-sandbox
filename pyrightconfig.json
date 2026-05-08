@@ -1,0 +1,8 @@
+{
+  "venvPath": ".",
+  "venv": ".venv",
+  "pythonVersion": "3.12",
+  "include": ["remove_bg.py", "server.py", "tests.py"],
+  "exclude": ["bak", ".venv", "outputs", "example_inputs"],
+  "reportPrivateImportUsage": "none"
+}
